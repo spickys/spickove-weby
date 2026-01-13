@@ -1,24 +1,30 @@
-# Custom WordPress Theme – Špičkové weby
+# Špičkové weby – WordPress portfolio theme
 
-Custom WordPress theme developed from scratch as a simple, clean and single-language website.
+This repository contains a custom WordPress theme built from scratch
+and used for my personal portfolio website:
+https://spickoveweby.cz
+
+The theme is designed as a clean, single-page portfolio and serves as a
+code showcase for WordPress and full-stack development.
 
 ## Features
 - Custom WordPress theme built from scratch
-- ACF Options Page for global content
+- ACF Options Page for global and reusable content
 - Custom templates (front-page, 404)
-- SCSS structure with variables
-- Responsive layout
+- Structured SCSS architecture with variables
+- Responsive and performance-focused layout
 
-## Technologies
+## Tech stack
 - WordPress
 - PHP
 - HTML
 - SCSS / CSS
 - JavaScript
-- ACF
+- Advanced Custom Fields (ACF)
 
 ## Notes
-This theme was intentionally designed as a minimalist solution focused on clarity, performance and maintainability.
+Projects showcased on the website are demo examples.
+Client work developed within agencies cannot be shared publicly due to NDA.
 
 ## Author
 Šárka Špičková
