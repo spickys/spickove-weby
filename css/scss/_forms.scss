@@ -1,0 +1,153 @@
+/////
+/// Form
+//////////////////
+form {
+    width: 100%;
+
+    .form {
+
+        &__layout {
+            display: flex;
+            flex-direction: column;
+            gap: 20px;
+        }
+
+        &__row {
+            width: 100%;
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 30px;
+        }
+    }
+
+    // -inputs, -textarea
+    input:not([type="submit"], [type="checkbox"], [type="radio"], [type="file"]), textarea {
+        width: 100%;
+        padding: 10px;
+        border: 1px solid transparent;
+
+        border-radius: 10px;
+
+        font-size: 16px;
+        font-weight: 400;
+
+        color: $input-color;
+        background-color: $input-bg;
+
+        
+
+        &:focus {
+            border-color: $input-color;
+            outline: 2px solid $dark-color;
+            outline-offset: 1px;
+        }
+    }
+
+    // -label
+    label {
+        display: flex;
+        flex-direction: column;
+        gap: 5px;
+        font-size: 14px;
+        cursor: pointer;
+        font-weight: 500;
+    }
+
+    // -textarea
+    textarea {
+        width: 100%;
+        max-height: 200px;
+        display: block;
+    }
+
+    // -checkboxWrapper
+    .form__checkbox {
+        max-width: max-content;
+
+        label {
+            flex-direction: row;
+            align-items: center;
+        }
+
+        span {
+            margin: 0;
+        }
+    }
+
+    // -checkbox
+    input[type="checkbox"] {
+        -webkit-appearance: none;
+        appearance: none;
+
+        width: 20px;
+        height: 20px;
+        border-radius: 3px;
+        display: grid;
+        place-content: center;
+
+        cursor: pointer;
+        margin: 0;
+        padding: 0;
+
+        background-color: $input-bg;
+        color: $input-color;
+    
+        &::before {
+            cursor: pointer;
+            font-size: 0;
+        }
+    
+        &:checked::before {
+            content: url(../images/icons/checkedCross.svg);
+        }
+    }
+}
+
+
+
+/////
+/// CF7 styles
+//////////////////
+.form__input.wpcf7-not-valid, .form__checkbox-input.wpcf7-not-valid input[type=checkbox] {
+    outline: 3px solid $error-color;
+}
+
+input:-webkit-autofill, input:-webkit-autofill:hover, input:-webkit-autofill:focus {
+    -webkit-text-fill-color:  $input-color;
+    transition: background-color 5000s ease-in-out 0s;
+}
+
+.wpcf7-spinner {
+    display: none !important;
+}
+
+.wpcf7-not-valid-tip {
+    color: $error-color;
+    font-size: 14px;
+    text-align: center;
+
+    position: absolute;
+    bottom: -20px;
+    font-weight: 500;
+}
+
+.wpcf7 form.invalid .wpcf7-response-output,
+.wpcf7 form.unaccepted .wpcf7-response-output,
+.wpcf7 form.payment-required .wpcf7-response-output,
+.wpcf7 form.failed .wpcf7-response-output,
+.wpcf7 form.aborted .wpcf7-response-output {
+    background-color: $error-color;
+    color: $light-color;
+}
+
+.wpcf7 form.sent .wpcf7-response-output {
+    background-color: $success-color;
+}
+.wpcf7 form .wpcf7-response-output {
+    margin: 0;
+    padding: 15px 10px;
+    font-size: 15px;
+    border: none;
+    text-align: center;
+    border-radius: 10px;
+}

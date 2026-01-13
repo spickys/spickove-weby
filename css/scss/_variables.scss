@@ -1,0 +1,86 @@
+/////
+//  Fonts
+//////////////////
+
+//  -Import fonts
+@font-face {
+    font-family: 'Avenir LT Pro';
+    src: url('./font/avenirLTPro-Light.woff2') format('woff2'),
+         url('./font/avenirLTPro-Light.woff') format('woff');
+    font-weight: 300;
+    font-style: normal;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: 'Avenir LT Pro';
+    src: url('./font/avenirLTPro-Book.woff2') format('woff2'),
+         url('./font/avenirLTPro-Book.woff') format('woff');
+    font-weight: 400;
+    font-style: normal;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: 'Avenir LT Pro';
+    src: url('./font/avenirLTPro-Medium.woff2') format('woff2'),
+         url('./font/avenirLTPro-Medium.woff') format('woff');
+    font-weight: 500;
+    font-style: normal;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: 'Avenir LT Pro';
+    src: url('./font/avenirLTPro-Heavy.woff2') format('woff2'),
+        url('./font/avenirLTPro-Heavy.woff') format('woff');
+    font-weight: bold;
+    font-style: normal;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: 'Avenir LT Pro';
+    src: url('./font/avenirLTPro-Black.woff2') format('woff2'),
+        url('./font/avenirLTPro-Black.woff') format('woff');
+    font-weight: 900;
+    font-style: normal;
+    font-display: swap;
+}
+
+//  -Fonts
+$primary-font: 'Avenir LT Pro', sans-serif;
+
+
+/////
+///  Colors
+//////////////////
+$primary-color: #2ACD8C;
+$secondary-color: #FB95AF; 
+$ternary-color:#7AB6FF; 
+
+$light-color: #F4F4F4; 
+$gray-color: #9A9A9A; 
+$dark-color: #222222; 
+
+// -form
+$input-bg: $dark-color; 
+$input-color: $light-color; 
+$label-color: $gray-color; 
+
+// -CF7
+$error-color: #DB2E4C; 
+$success-color: #6B9B0A; 
+
+
+/////
+///  Widht
+//////////////////
+$content-width-l: 1500px;
+$content-width-xl: 1600px;
+
+
+/////
+///  Transition
+//////////////////
+$transition-s: 0.30s;

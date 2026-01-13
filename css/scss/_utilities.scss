@@ -1,0 +1,46 @@
+.u-layout-grow {
+    flex: 1;
+    display: flex;
+    align-items: stretch;
+    justify-content: center;
+}
+
+.u-bg-light {
+    background: $light-color !important;
+    color: $dark-color;
+    
+    .button {
+         box-shadow: 4px 4px 0 0 $dark-color;
+    }
+}
+
+.u-pb-0 {
+    padding-bottom: 0;
+}
+
+.u-mx-a {
+  margin: 0 auto;
+}
+
+.u-ta-center {
+    text-align: center;
+}
+
+.u-stack-center {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  height: 100%;
+}
+
+.u-gap-s {
+  gap: 20px;
+}
+
+.u-gap-l {
+  gap: 30px;
+}
+
+.u-gap-xl {
+  gap: 50px;
+}
