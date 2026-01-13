@@ -22,9 +22,5 @@ code showcase for WordPress and full-stack development.
 - JavaScript
 - Advanced Custom Fields (ACF)
 
-## Notes
-Projects showcased on the website are demo examples.
-Client work developed within agencies cannot be shared publicly due to NDA.
-
 ## Author
 Šárka Špičková
