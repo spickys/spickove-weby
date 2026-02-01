@@ -1,26 +1,67 @@
-# Špičkové weby – WordPress portfolio theme
+# Špičkové weby – Custom WordPress Portfolio Theme
 
-This repository contains a custom WordPress theme built from scratch
-and used for my personal portfolio website:
-https://spickoveweby.cz
+This repository contains a fully custom WordPress theme built from scratch without using page builders or pre-made templates.
 
-The theme is designed as a clean, single-page portfolio and serves as a
-code showcase for WordPress and full-stack development.
+It powers my personal portfolio website:
 
-## Features
-- Custom WordPress theme built from scratch
-- ACF Options Page for global and reusable content
-- Custom templates (front-page, 404)
-- Structured SCSS architecture with variables
-- Responsive and performance-focused layout
+🔗 **Live demo:** https://spickoveweby.cz  
+💻 **Source code:** https://github.com/spickys/spickove-weby
 
-## Tech stack
+The project serves not only as a presentation website, but primarily as a structured example of WordPress theme architecture and frontend development.
+
+---
+
+## Tech Stack
+
 - WordPress
 - PHP
-- HTML
-- SCSS / CSS
+- HTML5
+- SCSS (custom architecture)
 - JavaScript
 - Advanced Custom Fields (ACF)
 
+---
+
+## What This Project Demonstrates
+
+- Designing and implementing a fully custom WordPress theme  
+- Working with WordPress templating hierarchy  
+- Using WordPress hooks (enqueueing assets, theme setup)  
+- Dynamic content management via ACF  
+- Structured SCSS architecture (variables, utilities, components)  
+- Clean separation of data and presentation layer  
+- Performance-oriented single-page layout  
+- Frontend logic without reliance on page builders  
+
+---
+
+## Architectural Approach
+
+The theme is intentionally structured with emphasis on:
+
+- Modular SCSS organization  
+- Reusable components  
+- Clear separation between content and presentation  
+- Maintainable and readable PHP structure  
+- Minimal external dependencies  
+
+ACF is used as a controlled content layer, allowing structured dynamic content while keeping layout logic fully custom.
+
+---
+
+## Project Purpose
+
+This project represents:
+
+- My approach to custom WordPress development  
+- My frontend architecture thinking  
+- My ability to build without visual builders  
+- My focus on clean structure and performance  
+
+The website is actively maintained and used as my production portfolio.
+
+---
+
 ## Author
+
 Šárka Špičková
